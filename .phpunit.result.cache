@@ -1,0 +1,1 @@
+{"version":2,"defects":{"Tests\\XmlParserTest::testParseSimpleXml":8},"times":{"SimpleTest::testOne":0.002,"SimpleTest::testMath":0,"XmlParserTest::testParseSimpleXml":0,"XmlParserTest::testParseEmptyXml":0,"XmlParserTest::testParseInvalidXml":0.001,"XmlParserTest::testParseNestedXml":0}}
